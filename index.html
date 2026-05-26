@@ -1,0 +1,33 @@
+<div class="calculator-container">
+  <div class="calculator-box">
+    <!-- Display Screen -->
+    <div class="display" id="screen">0</div>
+    
+    <!-- Buttons Layout using Grid -->
+    <div class="buttons-grid">
+      <!-- Row 1 -->
+      <button class="btn operator" onclick="clearScreen()">C</button>
+      <button class="btn operator" onclick="pressOp('/')">&divide;</button>
+      <button class="btn operator" onclick="pressOp('*')">&times;</button>
+      <button class="btn operator" onclick="pressOp('-')">&minus;</button>
+      
+      <!-- Row 2 -->
+      <button class="btn" onclick="pressNum('7')">7</button>
+      <button class="btn" onclick="pressNum('8')">8</button>
+      <button class="btn" onclick="pressNum('9')">9</button>
+      <button class="btn operator" onclick="pressOp('+')">+</button>
+      
+      <!-- Row 3 -->
+      <button class="btn" onclick="pressNum('4')">4</button>
+      <button class="btn" onclick="pressNum('5')">5</button>
+      <button class="btn" onclick="pressNum('6')">6</button>
+      <button class="btn equal" onclick="calculate()">=</button>
+      
+      <!-- Row 4 -->
+      <button class="btn" onclick="pressNum('1')">1</button>
+      <button class="btn" onclick="pressNum('2')">2</button>
+      <button class="btn" onclick="pressNum('3')">3</button>
+      <button class="btn" onclick="pressNum('0')">0</button>
+    </div>
+  </div>
+</div>
